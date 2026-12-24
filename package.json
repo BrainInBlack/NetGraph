@@ -42,9 +42,9 @@
   },
   "devDependencies": {
     "happy-dom": "^21.0.4",
-    "sass": "^1.108.2",
-    "typescript": "~7.0.2",
-    "vite": "^8.3.8",
+    "sass": "^2.2.0",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5",
     "vitest": "^5.1.1"
   },
   "dependencies": {
